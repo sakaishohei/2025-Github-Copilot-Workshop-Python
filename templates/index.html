@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>ポモドーロタイマー</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1 class="app-title">🍅 ポモドーロタイマー</h1>
+        <div class="mode-buttons">
+            <button class="active">ポモドーロ</button>
+            <button>短い休憩</button>
+            <button>長い休憩</button>
+        </div>
+        <div class="timer-display">
+            <span id="timer-minutes">25</span>:<span id="timer-seconds">00</span>
+        </div>
+        <div class="control-buttons">
+            <button class="start-btn">スタート</button>
+            <button class="stop-btn">ストップ</button>
+            <button class="reset-btn">リセット</button>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/timer.js') }}"></script>
+</body>
+</html>
